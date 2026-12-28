@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#181411" />
+    <title>The Back Streets — Alley Run</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="masthead">
+        <div class="brand"><span class="brand-mark">✦</span><span>ALLEY <b>RUN</b></span></div>
+        <div class="chapter"><span>CHAPTER 01</span><strong>THE BACK STREETS</strong></div>
+        <button id="restart" class="restart" type="button" aria-label="Restart mission">↻ <span>RESTART</span></button>
+      </header>
+
+      <section id="stage" class="stage" aria-label="Alleyway firefight. Aim with your mouse and click to shoot.">
+        <div class="scene-wash"></div>
+        <div id="aim" class="aim" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+        <div id="impact-layer" class="impact-layer" aria-hidden="true"></div>
+        <div id="muzzle" class="muzzle" aria-hidden="true"></div>
+
+        <div class="objective hud-panel">
+          <div class="waypoint"><span class="arrow">▲</span><strong>8 M</strong></div>
+          <div class="objective-copy"><small>OBJECTIVE</small><span>Street's barricaded. Find a way round.</span></div>
+          <div id="hostile-count" class="enemy-count">2 HOSTILES REMAINING</div>
+        </div>
+
+        <div class="health hud-panel">
+          <div class="portrait" aria-hidden="true">⌖</div>
+          <div class="health-copy"><div><strong id="health-value">97%</strong><span>MINT CONDITION</span></div><div class="health-track"><i></i></div></div>
+        </div>
+
+        <div class="ammo hud-panel">
+          <div class="ammo-label"><span>FIELD ISSUE</span><strong>BREACHER 12G</strong></div>
+          <div class="ammo-row"><span class="shotgun-icon" aria-hidden="true">◢</span><strong><span id="ammo-current">6</span><i>/</i><span id="ammo-reserve">24</span></strong><span class="shell-icon" aria-label="Shells">▧</span></div>
+          <button id="reload" type="button">R <span>RELOAD</span></button>
+        </div>
+
+        <div id="subtitle" class="subtitle hud-panel">
+          <span class="chancellor" aria-hidden="true">▣</span>
+          <p><strong>THE CHANCELLOR</strong><span id="dialogue">Hello, Corporal. I have calculated your chances of survival. I rounded them down to zero. It seemed polite.</span></p>
+        </div>
+
+        <div id="toast" class="toast" role="status" aria-live="polite">CLICK TO FIRE <span>·</span> R TO RELOAD</div>
+        <div id="end-card" class="end-card" hidden>
+          <span id="end-kicker">MISSION COMPLETE</span>
+          <strong id="end-title">STREET CLEARED</strong>
+          <button id="play-again" type="button">RUN IT BACK <span>↻</span></button>
+        </div>
+      </section>
+
+      <footer class="footer"><span><kbd>CLICK</kbd> FIRE <span class="divider">/</span> <kbd>R</kbd> RELOAD</span><span class="comic-stamp">NO BACKUP. NO PROBLEM.</span></footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
